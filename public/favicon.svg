@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Radiation symbol">
+  <rect width="64" height="64" rx="10" fill="#0a0f0a"/>
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#1f8f3a" stroke-width="2"/>
+  <g fill="#ffd400">
+    <path d="M18.5 8.62 A27 27 0 0 1 45.5 8.62 L36 25.07 A8 8 0 0 0 28 25.07 Z"/>
+    <path d="M18.5 8.62 A27 27 0 0 1 45.5 8.62 L36 25.07 A8 8 0 0 0 28 25.07 Z" transform="rotate(120 32 32)"/>
+    <path d="M18.5 8.62 A27 27 0 0 1 45.5 8.62 L36 25.07 A8 8 0 0 0 28 25.07 Z" transform="rotate(240 32 32)"/>
+    <circle cx="32" cy="32" r="6.5"/>
+  </g>
+</svg>

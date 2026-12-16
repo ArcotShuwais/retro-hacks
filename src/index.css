@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import "./styles/crt.css";
+
+@theme {
+  --color-bg: #0a0f0a;
+  --color-panel: #0d160e;
+  --color-phosphor: #33ff66;
+  --color-phosphor-dim: #1f8f3a;
+  --color-amber: #ffb000;
+  --color-rust: #8b4513;
+  --color-hazard: #ffd400;
+  --color-danger: #ff3b30;
+
+  --font-display: "VT323", "Share Tech Mono", ui-monospace, monospace;
+  --font-body: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-hero: "Bungee", "Black Ops One", Impact, sans-serif;
+}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow" cx="22%" cy="12%" r="85%">
+      <stop offset="0%" stop-color="#33ff66" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#33ff66" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0a0f0a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#1f8f3a" stroke-opacity="0.16" stroke-width="1"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000" fill-opacity="0.28"/>
+    </pattern>
+    <pattern id="hazard" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="20" height="40" fill="#ffd400"/>
+      <rect x="20" width="20" height="40" fill="#111111"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0a0f0a"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- original radiation emblem -->
+  <g transform="translate(930 300)" opacity="0.92">
+    <circle r="172" fill="#0d160e" stroke="#1f8f3a" stroke-width="3"/>
+    <circle r="150" fill="none" stroke="#1f8f3a" stroke-width="1.5" stroke-dasharray="6 8"/>
+    <g fill="#ffd400">
+      <path d="M-64.3 -110.7 A128 128 0 0 1 64.3 -110.7 L19 8.4 A38 38 0 0 0 -19 8.4 Z"/>
+      <path d="M-64.3 -110.7 A128 128 0 0 1 64.3 -110.7 L19 8.4 A38 38 0 0 0 -19 8.4 Z" transform="rotate(120)"/>
+      <path d="M-64.3 -110.7 A128 128 0 0 1 64.3 -110.7 L19 8.4 A38 38 0 0 0 -19 8.4 Z" transform="rotate(240)"/>
+      <circle r="30"/>
+    </g>
+  </g>
+
+  <!-- corner brackets -->
+  <g fill="none" stroke="#ffb000" stroke-width="3" opacity="0.8">
+    <path d="M40 84 V40 H84"/>
+    <path d="M1160 546 V590 H1116"/>
+  </g>
+
+  <text x="70" y="92" font-family="Consolas, 'Courier New', monospace" font-size="24" font-weight="700" fill="#ffb000" letter-spacing="4">EXADATA-TEC // VAULT 27</text>
+  <line x1="70" y1="116" x2="700" y2="116" stroke="#8b4513" stroke-width="2"/>
+
+  <text x="64" y="246" font-family="Impact, 'Arial Black', sans-serif" font-size="94" fill="#ffb000" letter-spacing="2">RETRO FEST'27</text>
+  <text x="64" y="362" font-family="Impact, 'Arial Black', sans-serif" font-size="132" fill="#33ff66" letter-spacing="3">RETRO HACKS</text>
+
+  <text x="70" y="426" font-family="Consolas, 'Courier New', monospace" font-size="30" font-weight="700" fill="#d7ffe2">THE WORLD ENDED. THE CODE DIDN'T.</text>
+  <text x="70" y="476" font-family="Consolas, 'Courier New', monospace" font-size="21" fill="#1fbf4a" letter-spacing="1">24-HOUR HACKATHON  //  EXADATA CLUB  //  SRM IST VADAPALANI</text>
+
+  <rect width="1200" height="630" fill="url(#scan)"/>
+  <rect y="586" width="1200" height="44" fill="url(#hazard)"/>
+  <rect y="0" width="1200" height="8" fill="#8b4513"/>
+  <rect x="0" y="0" width="1200" height="630" fill="none" stroke="#1f8f3a" stroke-width="4"/>
+</svg>

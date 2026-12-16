@@ -1,0 +1,318 @@
+{
+  "event": {
+    "name": "Retro Fest'27",
+    "subtitle": "Retro Hacks",
+    "tagline": "The world ended. The code didn't.",
+    "durationHours": 24,
+    "formatLabel": "2 DAYS ON CAMPUS",
+    "startDate": null,
+    "endDate": null,
+    "venue": "TBA",
+    "mapEmbedUrl": null,
+    "operator": "EXADATA-TEC",
+    "vault": "VAULT 27"
+  },
+  "organiser": {
+    "club": "Exadata Club",
+    "institution": "SRM Institute of Science and Technology, Vadapalani Campus",
+    "shortInstitution": "SRM IST, Vadapalani Campus"
+  },
+  "about": {
+    "paragraphs": [
+      "Retro Fest'27 is a 24-hour hackathon organised by the Exadata Club at SRM Institute of Science and Technology, Vadapalani Campus.",
+      "Two days on campus. Five frontier domains. One mission: turn a wild idea into working code before the clock runs out.",
+      "Build through the night inside a retro-futuristic wasteland terminal. Bring your team, your nerve and your best ideas."
+    ]
+  },
+  "registration": {
+    "url": null,
+    "open": false,
+    "status": "soon"
+  },
+  "process": [
+    {
+      "stage": "Round 1",
+      "title": "Online Presentation",
+      "description": "Register your team and present online.",
+      "fee": 120,
+      "note": "per team"
+    },
+    {
+      "stage": "Round 2",
+      "title": "On-Campus Hackathon",
+      "description": "Shortlisted teams only.",
+      "fee": 400,
+      "note": "per team (extra)"
+    },
+    {
+      "stage": "Elimination",
+      "title": "Day 1 Elimination",
+      "description": "Held on Day 1 of the on-campus event.",
+      "fee": null,
+      "note": "Eliminated teams must leave campus"
+    }
+  ],
+  "domains": [
+    { "id": "cyber", "name": "Cybersecurity", "icon": "shield", "problems": [] },
+    { "id": "aiml", "name": "Artificial Intelligence / Machine Learning", "icon": "cpu", "problems": [] },
+    { "id": "dl", "name": "Deep Learning", "icon": "network", "problems": [] },
+    { "id": "blockchain", "name": "Blockchain Technology", "icon": "link", "problems": [] },
+    { "id": "ds", "name": "Data Science", "icon": "chart", "problems": [] }
+  ],
+  "rules": [
+    {
+      "type": "danger",
+      "icon": "alert",
+      "label": "ELIMINATION",
+      "text": "Teams eliminated after the Day 1 elimination round must leave the college campus once results are announced. Eliminated participants may not stay on the premises."
+    },
+    {
+      "type": "info",
+      "icon": "home",
+      "label": "ACCOMMODATION",
+      "text": "Accommodation is not provided. Participants stay in the college during the event."
+    },
+    {
+      "type": "info",
+      "icon": "coffee",
+      "label": "FOOD & REFRESHMENTS",
+      "text": "Morning refreshments are provided on both days."
+    },
+    {
+      "type": "info",
+      "icon": "scroll",
+      "label": "GENERAL DIRECTIVES",
+      "text": "Participants must follow all rules and guidelines given by the organising team."
+    },
+    {
+      "type": "pending",
+      "icon": "pending",
+      "label": "MORE DIRECTIVES",
+      "text": null
+    }
+  ],
+  "schedule": [
+    {
+      "day": "Day 1",
+      "date": "TBA",
+      "items": [{ "time": "TBA", "title": "TBA", "description": "TBA" }]
+    },
+    {
+      "day": "Day 2",
+      "date": "TBA",
+      "items": [{ "time": "TBA", "title": "TBA", "description": "TBA" }]
+    }
+  ],
+  "faq": [
+    { "question": "When does Retro Hacks take place?", "answer": "TBA" },
+    { "question": "Where is the event held?", "answer": "TBA" },
+    { "question": "Who can participate?", "answer": "TBA" },
+    { "question": "What is the team size?", "answer": "TBA" },
+    { "question": "How do I register?", "answer": "TBA" }
+  ],
+  "contacts": [],
+  "socials": {
+    "instagram": null,
+    "linkedin": null,
+    "email": null
+  },
+  "ui": {
+    "placeholder": "[ DATA CORRUPTED — TBA ]",
+    "error": "DATA LINK OFFLINE. RELOAD THE TERMINAL TO TRY AGAIN.",
+    "skipToContent": "SKIP TO MAIN TERMINAL",
+    "brand": { "system": "EXADATA-TEC", "vault": "VAULT 27" },
+    "nav": {
+      "ariaLabel": "Main navigation",
+      "links": [
+        { "href": "#about", "label": "ABOUT" },
+        { "href": "#domains", "label": "DOMAINS" },
+        { "href": "#process", "label": "PROCESS" },
+        { "href": "#schedule", "label": "SCHEDULE" },
+        { "href": "#rules", "label": "RULES" },
+        { "href": "#venue", "label": "VENUE" },
+        { "href": "#faq", "label": "FAQ" },
+        { "href": "#contact", "label": "CONTACT" }
+      ],
+      "soundEnable": "ENABLE TERMINAL SOUND",
+      "soundDisable": "DISABLE TERMINAL SOUND",
+      "soundOnLabel": "SND:ON",
+      "soundOffLabel": "SND:OFF",
+      "menuOpen": "OPEN MENU",
+      "menuClose": "CLOSE MENU"
+    },
+    "register": {
+      "open": "REGISTER NOW",
+      "soon": "OPENING SOON",
+      "closed": "CLOSED",
+      "dialogSoonTitle": "REGISTRATION OPENING SOON",
+      "dialogSoonBody": "The registration terminal is not online yet. The link will appear here when the Exadata Club opens entries.",
+      "dialogClosedTitle": "REGISTRATION CLOSED",
+      "dialogClosedBody": "Registration for Retro Hacks is closed. Keep an eye on our social channels for the next transmission.",
+      "close": "CLOSE"
+    },
+    "hero": {
+      "presents": "EXADATA CLUB PRESENTS",
+      "badge": "VAULT 27 // 24-HR HACKATHON",
+      "scroll": "SCROLL TO DECRYPT"
+    },
+    "countdown": {
+      "title": "MISSION CLOCK",
+      "days": "DAYS",
+      "hours": "HRS",
+      "minutes": "MIN",
+      "seconds": "SEC",
+      "live": "LIVE",
+      "ended": "ENDED",
+      "tbaLabel": "TBA",
+      "liveSub": "EVENT IN PROGRESS",
+      "endedSub": "TRANSMISSION COMPLETE",
+      "tbaSub": "MISSION CLOCK OFFLINE — EVENT DATE PENDING",
+      "progressLive": "EVENT PROGRESS",
+      "progressWait": "SIGNAL SCANNING",
+      "progressDone": "ARCHIVE SEALED",
+      "ariaLabel": "Countdown to Retro Hacks"
+    },
+    "sections": {
+      "about": { "kicker": "FILE 02 // MISSION BRIEF", "title": "WHAT IS RETRO HACKS?" },
+      "domains": {
+        "kicker": "FILE 03 // FRONTIER DOMAINS",
+        "title": "CHOOSE YOUR FRONTIER",
+        "intro": "Five domains. Five ways to survive the wasteland. Open a dossier to read its classified problem statements."
+      },
+      "process": {
+        "kicker": "FILE 04 // ENTRY PROTOCOL",
+        "title": "SELECTION PROCESS",
+        "intro": "Two rounds and one on-campus elimination. Follow the signal from online pitch to the 24-hour hackathon."
+      },
+      "schedule": {
+        "kicker": "FILE 05 // TRANSMISSION LOG",
+        "title": "EVENT SCHEDULE",
+        "intro": "The full two-day timeline is being decrypted. Check back for the hour-by-hour log."
+      },
+      "rules": {
+        "kicker": "FILE 06 // SURVIVAL DIRECTIVES",
+        "title": "RULES & INSTRUCTIONS",
+        "intro": "Read the directives before you enter the vault. Survive the wasteland and respect the campus."
+      },
+      "venue": {
+        "kicker": "FILE 07 // COORDINATES",
+        "title": "VENUE",
+        "intro": "Find the vault on campus. Exact room and map coordinates will be transmitted soon."
+      },
+      "faq": {
+        "kicker": "FILE 08 // COMMON TRANSMISSIONS",
+        "title": "FREQUENTLY ASKED QUESTIONS",
+        "intro": "Answers are being decrypted. Here is what we can confirm so far."
+      },
+      "contact": {
+        "kicker": "FILE 09 // UPLINK",
+        "title": "CONTACT",
+        "intro": "Reach the organisers behind Retro Hacks."
+      }
+    },
+    "about": {
+      "facts": {
+        "date": "DATE",
+        "venue": "VENUE",
+        "duration": "DURATION",
+        "format": "FORMAT",
+        "organiser": "ORGANISER",
+        "durationSuffix": "HRS"
+      }
+    },
+    "domains": {
+      "cardCodePrefix": "DOM",
+      "viewButton": "VIEW PROBLEM STATEMENTS",
+      "modalKicker": "PROBLEM STATEMENT DOSSIER",
+      "problemCount": "FILES",
+      "classified": "[ CLASSIFIED ] Problem statements under review by HOD. Transmission incoming...",
+      "close": "CLOSE"
+    },
+    "process": {
+      "stagePrefix": "STAGE",
+      "feeLabel": "ENTRY FEE",
+      "noFee": "—"
+    },
+    "schedule": {
+      "tabsAria": "Schedule days",
+      "timeLabel": "TIME"
+    },
+    "rules": {
+      "pending": "[ MORE DIRECTIVES PENDING ]"
+    },
+    "venue": {
+      "venueLabel": "VENUE",
+      "campusLabel": "CAMPUS",
+      "mapTitle": "CAMPUS MAP",
+      "mapAria": "Campus map for Retro Hacks"
+    },
+    "faq": {
+      "listAria": "Frequently asked questions"
+    },
+    "contact": {
+      "coordinatorsLabel": "COORDINATORS",
+      "socialsLabel": "SOCIAL CHANNELS",
+      "clubLabel": "OPERATED BY",
+      "socialLabels": {
+        "instagram": "INSTAGRAM",
+        "linkedin": "LINKEDIN",
+        "email": "EMAIL"
+      }
+    },
+    "footer": {
+      "terminalHint": "PRESS ~ TO OPEN ROOT TERMINAL",
+      "copyright": "© 2027 Exadata Club, SRM IST Vadapalani Campus.",
+      "disclaimer": "An original retro-futuristic terminal experience. Built for the wasteland.",
+      "backToTop": "BACK TO TOP"
+    },
+    "modal": {
+      "close": "CLOSE"
+    },
+    "terminal": {
+      "title": "EXADATA-TEC // ROOT SHELL",
+      "hint": "TYPE 'HELP' FOR COMMANDS",
+      "welcome": "RETRO-HACKS OS v27 ROOT SHELL ONLINE.",
+      "prompt": ">",
+      "inputLabel": "Terminal command",
+      "unknown": "UNKNOWN COMMAND. TYPE 'HELP' FOR COMMANDS.",
+      "helpTitle": "AVAILABLE COMMANDS:",
+      "commands": {
+        "help": "help — list commands",
+        "domains": "domains — list the five frontier domains",
+        "register": "register — show registration status",
+        "rules": "rules — list survival directives",
+        "clear": "clear — clear the terminal",
+        "exit": "exit — close the terminal"
+      },
+      "registerOnline": "REGISTRATION IS OPEN. TRANSMITTING LINK...",
+      "registerSoon": "REGISTRATION IS OPENING SOON. ENTRY TRANSMISSION PENDING.",
+      "registerClosed": "REGISTRATION IS CLOSED.",
+      "domainsHeader": "FRONTIER DOMAINS:",
+      "rulesHeader": "SURVIVAL DIRECTIVES:",
+      "cleared": "TERMINAL CLEARED.",
+      "closeLabel": "CLOSE"
+    },
+    "notFound": {
+      "documentTitle": "404 — SIGNAL LOST",
+      "kicker": "ERROR CODE 404 // DEAD FREQUENCY",
+      "code": "404",
+      "title": "SIGNAL LOST",
+      "body": "This sector of the wasteland does not exist. The archive has no record of this location.",
+      "cta": "RETURN TO BASE"
+    }
+  },
+  "boot": {
+    "title": "RETRO-HACKS OS v27",
+    "lines": [
+      "> INITIALIZING RETRO-HACKS OS v27...",
+      "> MOUNTING VAULT 27 ARCHIVE ........ OK",
+      "> CHECKING RADIATION LEVELS ........ NOMINAL",
+      "> LOADING EXADATA-TEC TERMINAL .... OK",
+      "> ESTABLISHING WASTELAND UPLINK .... ONLINE",
+      "> WELCOME, WANDERER."
+    ],
+    "skip": "SKIP [ESC]",
+    "ready": "SYSTEM READY",
+    "ariaLabel": "Boot sequence"
+  }
+}
