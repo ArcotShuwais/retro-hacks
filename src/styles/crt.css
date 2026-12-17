@@ -405,6 +405,18 @@ footer[id] {
   overflow-wrap: anywhere;
 }
 
+/* ---------- Poster frame ---------- */
+.poster-scanlines {
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.24) 0px,
+    rgba(0, 0, 0, 0.24) 1px,
+    rgba(0, 0, 0, 0) 1px,
+    rgba(0, 0, 0, 0) 3px
+  );
+  box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.55);
+}
+
 /* ---------- Links and nav ---------- */
 .nav-link {
   position: relative;

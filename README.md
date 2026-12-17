@@ -50,6 +50,7 @@ Set the real value in `event.json` and the placeholder disappears. No code chang
 | What to change | Field in `src/data/event.json` |
 | --- | --- |
 | Event date | `event.startDate` (ISO 8601, for example `"2027-03-13T09:00:00+05:30"`) |
+| Event poster | `poster`: put the image in `public/` (for example `public/poster.png`) and set `poster` to `"/poster.png"`. `null` shows the "coming soon" placeholder. |
 | Event end date | `event.endDate` (optional; defaults to `startDate` + `durationHours`) |
 | Venue and map | `event.venue`, `event.mapEmbedUrl` (Google Maps embed URL) |
 | Registration link | `registration.url`, `registration.open` (`true`) |

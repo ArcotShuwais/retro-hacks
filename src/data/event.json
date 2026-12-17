@@ -1,4 +1,5 @@
 {
+  "poster": null,
   "event": {
     "name": "Retro Fest'27",
     "subtitle": "Retro Hacks",
@@ -209,6 +210,14 @@
         "title": "CONTACT",
         "intro": "Reach the organisers behind Retro Hacks."
       }
+    },
+    "poster": {
+      "label": "OFFICIAL POSTER",
+      "title": "OFFICIAL POSTER",
+      "placeholder": "[ OFFICIAL POSTER — COMING SOON ]",
+      "hint": "PR POSTER",
+      "caption": "SHARE THIS AROUND CAMPUS",
+      "alt": "Retro Fest'27 Retro Hacks official event poster"
     },
     "about": {
       "facts": {

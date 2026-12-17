@@ -154,6 +154,14 @@ export interface UiContent {
     faq: SectionCopy;
     contact: SectionCopy;
   };
+  poster: {
+    label: string;
+    title: string;
+    placeholder: string;
+    hint: string;
+    caption: string;
+    alt: string;
+  };
   about: {
     facts: {
       date: string;
@@ -255,6 +263,7 @@ export interface BootContent {
 }
 
 export interface EventData {
+  poster: string | null;
   event: EventInfo;
   organiser: Organiser;
   about: AboutContent;
