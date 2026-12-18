@@ -23,9 +23,17 @@ export interface AboutContent {
 }
 
 export interface Registration {
-  url: string | null;
+  registrationFormUrl: string | null;
   open: boolean;
   status: "soon" | "open" | "closed" | string;
+}
+
+export interface WhatToBring {
+  kicker: string;
+  title: string;
+  intro: string;
+  items: string[];
+  note: string;
 }
 
 export interface ProcessStep {
@@ -121,6 +129,13 @@ export interface UiContent {
     dialogClosedTitle: string;
     dialogClosedBody: string;
     close: string;
+  };
+  howToRegister: {
+    kicker: string;
+    title: string;
+    formBadge: string;
+    steps: string[];
+    feeNote: string;
   };
   hero: {
     presents: string;
@@ -268,6 +283,7 @@ export interface EventData {
   organiser: Organiser;
   about: AboutContent;
   registration: Registration;
+  whatToBring: WhatToBring;
   process: ProcessStep[];
   domains: Domain[];
   rules: Rule[];

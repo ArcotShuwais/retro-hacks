@@ -3,7 +3,7 @@ import { formatFee } from "../lib/format";
 import { Field } from "./Placeholder";
 import { Reveal } from "./Reveal";
 import { SectionHeading } from "./SectionHeading";
-import { RegisterButton } from "./RegisterButton";
+import { HowToRegister } from "./HowToRegister";
 import { ChevronDown, ChevronRight } from "lucide-react";
 
 export function Process({ data }: { data: EventData }) {
@@ -87,8 +87,8 @@ export function Process({ data }: { data: EventData }) {
           })}
         </ol>
 
-        <Reveal delay={0.1} className="mt-10 flex justify-center md:mt-12">
-          <RegisterButton data={data} variant="process" />
+        <Reveal delay={0.1} className="mt-10 md:mt-12">
+          <HowToRegister data={data} />
         </Reveal>
       </div>
     </section>

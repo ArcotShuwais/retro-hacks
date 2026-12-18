@@ -44,7 +44,9 @@ export function getRegisterState(
   registration: Registration,
   ui: EventData["ui"],
 ): { state: RegisterState; label: string; href: string | null } {
-  const url = isMissing(registration.url) ? null : (registration.url as string);
+  const url = isMissing(registration.registrationFormUrl)
+    ? null
+    : (registration.registrationFormUrl as string);
 
   if (registration.status === "closed") {
     return { state: "closed", label: ui.register.closed, href: null };

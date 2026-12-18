@@ -26,9 +26,22 @@
     ]
   },
   "registration": {
-    "url": null,
+    "registrationFormUrl": null,
     "open": false,
     "status": "soon"
+  },
+  "whatToBring": {
+    "kicker": "SURVIVAL KIT",
+    "title": "WHAT TO BRING",
+    "intro": "Pack these items for the hackathon.",
+    "items": [
+      "Laptop",
+      "Laptop charger",
+      "Phone charger",
+      "Power bank",
+      "Any adapters or accessories you need"
+    ],
+    "note": "The organisers do not provide systems or devices. Bring everything your team needs."
   },
   "process": [
     {
@@ -200,13 +213,24 @@
     },
     "register": {
       "open": "REGISTER NOW",
-      "soon": "OPENING SOON",
+      "soon": "REGISTER — LINK COMING SOON",
       "closed": "CLOSED",
-      "dialogSoonTitle": "REGISTRATION OPENING SOON",
-      "dialogSoonBody": "The registration terminal is not online yet. The link will appear here when the Exadata Club opens entries.",
+      "dialogSoonTitle": "REGISTRATION LINK COMING SOON",
+      "dialogSoonBody": "The Google Form link is not ready yet. One form will cover all five domains. The link will appear here when the Exadata Club shares it.",
       "dialogClosedTitle": "REGISTRATION CLOSED",
       "dialogClosedBody": "Registration for Retro Hacks is closed. Keep an eye on our social channels for the next transmission.",
       "close": "CLOSE"
+    },
+    "howToRegister": {
+      "kicker": "ENTRY TERMINAL",
+      "title": "HOW TO REGISTER",
+      "formBadge": "ONE GOOGLE FORM FOR ALL 5 DOMAINS",
+      "steps": [
+        "Fill the Google Form. It is linked from this page.",
+        "Pick your domain in the form. The same form covers all five domains.",
+        "Submit the form and wait for the confirmation and next steps from the Exadata Club."
+      ],
+      "feeNote": "Entry fees are listed in the selection process above."
     },
     "hero": {
       "presents": "EXADATA CLUB PRESENTS",
@@ -224,7 +248,7 @@
       "tbaLabel": "TBA",
       "liveSub": "EVENT IN PROGRESS",
       "endedSub": "TRANSMISSION COMPLETE",
-      "tbaSub": "MISSION CLOCK OFFLINE — EVENT DATE PENDING",
+      "tbaSub": "Countdown starts once the date is announced.",
       "progressLive": "EVENT PROGRESS",
       "progressWait": "SIGNAL SCANNING",
       "progressDone": "ARCHIVE SEALED",

@@ -2,6 +2,7 @@ import type { EventData, Rule } from "../lib/types";
 import { Field } from "./Placeholder";
 import { Reveal } from "./Reveal";
 import { SectionHeading } from "./SectionHeading";
+import { WhatToBring } from "./WhatToBring";
 import {
   AlertTriangle,
   Bot,
@@ -100,6 +101,8 @@ export function Rules({ data }: { data: EventData }) {
             })}
           </div>
         ) : null}
+
+        <WhatToBring data={data} />
 
         {pendingRules.length > 0 ? (
           <div className="mt-6 space-y-4">
