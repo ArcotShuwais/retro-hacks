@@ -4,10 +4,16 @@ import { Reveal } from "./Reveal";
 import { SectionHeading } from "./SectionHeading";
 import {
   AlertTriangle,
+  Bot,
   Coffee,
+  GitBranch,
+  Hammer,
   Home,
   Hourglass,
+  Laptop,
+  MapPin,
   ScrollText,
+  Users,
   type LucideIcon,
 } from "lucide-react";
 
@@ -17,6 +23,12 @@ const ICONS: Record<string, LucideIcon> = {
   coffee: Coffee,
   scroll: ScrollText,
   pending: Hourglass,
+  hammer: Hammer,
+  git: GitBranch,
+  laptop: Laptop,
+  pin: MapPin,
+  bot: Bot,
+  users: Users,
 };
 
 function DangerRule({ data, rule }: { data: EventData; rule: Rule }) {

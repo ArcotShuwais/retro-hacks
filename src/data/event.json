@@ -33,8 +33,8 @@
   "process": [
     {
       "stage": "Round 1",
-      "title": "Online Presentation",
-      "description": "Register your team and present online.",
+      "title": "Online Presentation Round",
+      "description": "Present your idea online. Use a maximum of 7 slides. Your slides must cover: the problem statement you chose, your proposed solution, how you will build it, your prototype plan, and the technologies you will use.",
       "fee": 120,
       "note": "per team"
     },
@@ -86,22 +86,79 @@
       "text": "Participants must follow all rules and guidelines given by the organising team."
     },
     {
-      "type": "pending",
-      "icon": "pending",
-      "label": "MORE DIRECTIVES",
-      "text": null
+      "type": "info",
+      "icon": "hammer",
+      "label": "BUILD FROM SCRATCH",
+      "text": "Pre-developed prototypes are not allowed. Build your project from scratch on the day of the event."
+    },
+    {
+      "type": "info",
+      "icon": "git",
+      "label": "NEW REPOSITORY",
+      "text": "Create a new public GitHub or GitLab repository only after the official kickoff announcement. Do not use a project you built before the event."
+    },
+    {
+      "type": "info",
+      "icon": "laptop",
+      "label": "BRING YOUR OWN DEVICES",
+      "text": "Bring your own laptop, charger, adapters, phone charger, power bank and any other accessories you need. The organisers will not provide systems or devices."
+    },
+    {
+      "type": "info",
+      "icon": "pin",
+      "label": "STAY ON CAMPUS",
+      "text": "Stay on campus for the whole hackathon. Do not leave the venue during the event without permission from the organisers."
+    },
+    {
+      "type": "info",
+      "icon": "bot",
+      "label": "AI TOOLS",
+      "text": "You may use AI tools as supporting tools. Your slide deck, solution, code and understanding must be your team's own work."
+    },
+    {
+      "type": "info",
+      "icon": "users",
+      "label": "EVERY MEMBER EXPLAINS",
+      "text": "Every team member must be able to explain your solution and answer the judges' questions."
     }
   ],
   "schedule": [
     {
       "day": "Day 1",
       "date": "TBA",
-      "items": [{ "time": "TBA", "title": "TBA", "description": "TBA" }]
+      "items": [
+        {
+          "time": "Before 9:00 AM",
+          "title": "Report to the Auditorium",
+          "description": "All teams must report to the auditorium before 9:00 AM for the commencement."
+        },
+        {
+          "time": "11:00 AM",
+          "title": "Hackathon Begins",
+          "description": "The 24-hour hackathon starts at 11:00 AM. All teams must be ready to start development at this time."
+        },
+        {
+          "time": "6:00 PM",
+          "title": "Elimination Results",
+          "description": "We announce the elimination results at 6:00 PM. Shortlisted teams move on to Day 2."
+        }
+      ]
     },
     {
       "day": "Day 2",
       "date": "TBA",
-      "items": [{ "time": "TBA", "title": "TBA", "description": "TBA" }]
+      "items": [
+        {
+          "time": "Day 2",
+          "title": "Final Development and Judging",
+          "description": "Shortlisted teams continue development. Complete your solution and show your working prototype to the judges. Judges check your progress, technical work, problem-solving approach and how well you explain your work."
+        },
+        {
+          "time": "12:00 PM",
+          "title": "Final Results",
+          "description": "We announce the final results at 12:00 PM on Day 2."
+        }
+      ]
     }
   ],
   "faq": [
@@ -188,7 +245,7 @@
       "schedule": {
         "kicker": "FILE 05 // TRANSMISSION LOG",
         "title": "EVENT SCHEDULE",
-        "intro": "The full two-day timeline is being decrypted. Check back for the hour-by-hour log."
+        "intro": "Here is the plan for both days. Exact dates will be posted soon."
       },
       "rules": {
         "kicker": "FILE 06 // SURVIVAL DIRECTIVES",
