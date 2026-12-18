@@ -56,7 +56,7 @@ Set the real value in `event.json` and the placeholder disappears. No code chang
 | Registration link | Paste the single Google Form link in `registration.registrationFormUrl` (one form covers all five domains) and set `registration.open` to `true`. |
 | Registration state | `registration.status`: `"soon"`, `"open"` or `"closed"` |
 | What to bring checklist | `whatToBring`: title, intro, `items` list and note |
-| How to register steps | `ui.howToRegister`: title, badge, `steps` list and fee note |
+| How to register steps | `ui.howToRegister`: title, `steps` list and fee note |
 | Problem statements | `domains[].problems`: `{ "code": "CY01", "title": "...", "description": "..." }` |
 | Schedule | `schedule`: `[{ "day": "Day 1", "date": "...", "items": [{ "time": "...", "title": "...", "description": "..." }] }]` |
 | FAQ | `faq`: `[{ "question": "...", "answer": "..." }]` |

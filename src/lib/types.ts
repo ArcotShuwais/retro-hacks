@@ -133,7 +133,6 @@ export interface UiContent {
   howToRegister: {
     kicker: string;
     title: string;
-    formBadge: string;
     steps: string[];
     feeNote: string;
   };
